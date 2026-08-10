@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seja um Parceiro TopBio — Transforme cuidado em oportunidade</title>
+<meta name="description" content="Apresente a TopBio a instituições, clínicas e profissionais. Quando a parceria é efetivada, pode receber comissões recorrentes.">
+<meta name="theme-color" content="#004A3C">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seja um Parceiro TopBio">
+<meta property="og:description" content="Indique. Conecte. Cresça. Comissões recorrentes por parcerias efetivadas.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --green-950:#00291F;
+  --green-900:#004A3C;
+  --green-700:#0F6E56;
+  --gold:#CA9649;
+  --gold-light:#E3B978;
+  --cream:#E8E0CD;
+  --cream-card:#F7F2E4;
+  --ink:#1D2B26;
+  --ink-soft:#4A5A54;
+
+  --maxw:760px;
+  --r:14px;
+  --pad:clamp(18px,5vw,34px);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+
+body{
+  font-family:'Poppins',system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+.wrap{max-width:var(--maxw);margin:0 auto;background:var(--cream);box-shadow:0 0 60px rgba(0,41,31,.10)}
+
+/* ---------- HEADER ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(15,110,86,.55) 0%, transparent 55%),
+    linear-gradient(140deg,#00382C 0%, var(--green-900) 45%, #00594A 100%);
+  padding:var(--pad);
+  padding-block:clamp(26px,7vw,40px);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;top:-30%;right:-22%;
+  width:70%;aspect-ratio:1;border-radius:50%;
+  border:1px solid rgba(202,150,73,.22);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:flex;flex-direction:column;gap:20px}
+
+.logo-card{
+  background:var(--cream-card);
+  border-radius:var(--r);
+  /* Contorno definido para destacar do fundo verde.
+     Para preto puro, trocar por: 2px solid #000 */
+  border:2px solid var(--green-950);
+  padding:14px 18px;
+  width:fit-content;
+  max-width:230px;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);
+}
+.logo-card img{display:block;width:100%;height:auto}
+
+.eyebrow{
+  font-size:.72rem;font-weight:500;letter-spacing:.32em;
+  text-transform:uppercase;color:var(--cream);opacity:.85;
+}
+.brandword{
+  font-size:clamp(2.7rem,12vw,3.9rem);
+  font-weight:800;letter-spacing:.02em;line-height:.95;
+  color:var(--gold);
+  margin-block:4px 8px;
+}
+.tagline{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-style:italic;font-size:clamp(1.05rem,3.6vw,1.3rem);
+  color:var(--cream);opacity:.92;
+}
+
+/* ---------- SECTIONS ---------- */
+.section{padding:clamp(22px,5vw,32px) var(--pad)}
+.section + .section{padding-top:0}
+
+.section-title{
+  text-align:center;
+  font-size:clamp(1.05rem,4.2vw,1.35rem);
+  font-weight:700;letter-spacing:.10em;text-transform:uppercase;
+  color:var(--green-900);
+  margin-bottom:20px;
+}
+.section-title::after{
+  content:"";display:block;width:58px;height:3px;
+  background:var(--gold);border-radius:2px;margin:9px auto 0;
+}
+
+.card{
+  background:var(--cream-card);
+  border:1px solid rgba(0,74,60,.10);
+  border-radius:var(--r);
+  padding:clamp(16px,4.5vw,22px);
+}
+
+.lead-title{
+  font-size:clamp(1.15rem,4.6vw,1.45rem);
+  font-weight:700;letter-spacing:.01em;
+  color:var(--green-900);margin-bottom:8px;
+}
+.lead-text{font-size:.94rem;color:var(--ink-soft);font-weight:300}
+
+/* ---------- STEPS ---------- */
+.steps{display:grid;gap:12px}
+@media(min-width:640px){.steps{grid-template-columns:repeat(3,1fr)}}
+
+.step{
+  background:var(--cream-card);
+  border:1px solid rgba(0,74,60,.10);
+  border-radius:var(--r);
+  padding:20px 16px;
+  text-align:center;
+}
+.step-num{
+  width:44px;height:44px;margin:0 auto 12px;
+  border-radius:50%;
+  background:var(--green-900);
+  color:var(--gold-light);
+  display:grid;place-items:center;
+  font-weight:700;font-size:1.05rem;
+  box-shadow:0 0 0 4px rgba(0,74,60,.08);
+}
+.step h3{
+  font-size:.9rem;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--green-900);margin-bottom:6px;
+}
+.step p{font-size:.85rem;color:var(--ink-soft);font-weight:300}
+
+/* ---------- EARNINGS ---------- */
+.earn{
+  background:linear-gradient(135deg,var(--green-950),var(--green-900) 60%,#00553F);
+  border-radius:18px;
+  padding:clamp(22px,5.5vw,30px);
+  color:var(--cream);
+  display:flex;flex-wrap:wrap;align-items:center;gap:22px;
+  position:relative;overflow:hidden;
+}
+.earn-main{flex:1 1 230px;min-width:0}
+.earn-label{
+  font-size:.66rem;font-weight:600;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:6px;
+}
+.earn-figure{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+.earn-prefix{font-size:clamp(1rem,3.6vw,1.2rem);font-weight:700}
+.earn-value{
+  font-size:clamp(2.6rem,11.5vw,3.6rem);
+  font-weight:800;line-height:1;color:var(--gold);
+  letter-spacing:-.01em;font-variant-numeric:tabular-nums;
+}
+.earn-value sup{font-size:.34em;vertical-align:super;font-weight:600}
+.earn-note{font-size:.88rem;font-weight:400;margin-top:8px;opacity:.9}
+
+.seal{
+  flex:0 0 auto;width:118px;height:118px;border-radius:50%;
+  background:radial-gradient(circle at 34% 30%,var(--gold-light),var(--gold) 72%);
+  color:var(--green-950);
+  display:grid;place-content:center;text-align:center;
+  padding:8px;line-height:1.15;
+  box-shadow:0 0 0 5px rgba(202,150,73,.18);
+  transform:rotate(-6deg);
+  margin-inline:auto;
+}
+.seal small{display:block;font-size:.56rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.seal strong{display:block;font-size:1.18rem;font-weight:800;letter-spacing:.02em;margin-block:1px}
+
+/* ---------- BENEFITS ---------- */
+.benefits{display:grid;gap:12px}
+@media(min-width:640px){.benefits{grid-template-columns:1fr 1fr}}
+
+.benefit{
+  background:var(--cream-card);
+  border:1px solid rgba(0,74,60,.10);
+  border-radius:var(--r);
+  padding:18px;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.check{
+  flex:0 0 auto;width:34px;height:34px;border-radius:50%;
+  background:var(--green-900);display:grid;place-items:center;
+}
+.check svg{width:16px;height:16px;stroke:var(--cream);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.benefit h3{
+  font-size:.86rem;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--green-900);margin-bottom:4px;
+}
+.benefit p{font-size:.85rem;color:var(--ink-soft);font-weight:300}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:var(--cream-card);
+  border:1px dashed rgba(202,150,73,.65);
+  border-radius:var(--r);
+  padding:clamp(20px,5vw,26px);
+  text-align:center;
+}
+.cta h2{font-size:clamp(1.15rem,4.6vw,1.4rem);font-weight:700;color:var(--green-900);margin-bottom:8px}
+.cta p{font-size:.92rem;color:var(--ink-soft);font-weight:300;margin-bottom:18px}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;max-width:340px;
+  padding:15px 22px;border-radius:50px;
+  font-size:.98rem;font-weight:600;letter-spacing:.02em;
+  text-decoration:none;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:0 0 auto}
+.btn-wa{
+  background:linear-gradient(135deg,#25D366,#128C7E);
+  color:#fff;
+  box-shadow:0 8px 22px rgba(18,140,126,.35);
+  animation:breathe 2.8s ease-in-out infinite;
+}
+.btn-alt{
+  background:transparent;color:var(--green-900);
+  border:1.5px solid rgba(0,74,60,.35);
+  margin-top:10px;font-weight:500;font-size:.9rem;
+}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px)}
+.btn-wa:hover,.btn-wa:focus-visible{box-shadow:0 12px 30px rgba(18,140,126,.5)}
+
+@keyframes breathe{
+  0%,100%{box-shadow:0 8px 22px rgba(18,140,126,.35)}
+  50%{box-shadow:0 8px 30px rgba(37,211,102,.6)}
+}
+
+/* ---------- FOOTER ---------- */
+.footer{
+  background:linear-gradient(160deg,var(--green-900),var(--green-950));
+  color:var(--cream);
+  padding:clamp(26px,6vw,34px) var(--pad) 22px;
+  margin-top:clamp(22px,5vw,32px);
+}
+.contacts{display:grid;gap:12px}
+@media(min-width:640px){.contacts{grid-template-columns:1fr 1fr}}
+
+.contact{
+  display:flex;align-items:center;gap:13px;
+  color:var(--cream);text-decoration:none;font-size:.9rem;font-weight:400;
+  padding:5px 0;border-radius:8px;
+  transition:opacity .18s ease;
+}
+.contact:hover,.contact:focus-visible{opacity:.72}
+.ci{
+  flex:0 0 auto;width:36px;height:36px;border-radius:50%;
+  background:var(--gold);display:grid;place-items:center;
+}
+.ci svg{width:17px;height:17px;fill:var(--green-950)}
+
+.disclaimer{
+  margin-top:24px;padding-top:16px;
+  border-top:1px solid rgba(232,224,205,.16);
+  font-size:.68rem;line-height:1.55;font-weight:300;
+  color:rgba(232,224,205,.62);text-align:center;
+}
+
+/* ---------- A11Y / MOTION ---------- */
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="logo-card">
+        <img src="data:image/webp;base64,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" alt="TopBio — Viver melhor todos os dias" width="442" height="201">
+      </div>
+      <div>
+        <p class="eyebrow">Seja um parceiro</p>
+        <h1 class="brandword">TOPBIO</h1>
+        <p class="tagline">Transforme cuidado em oportunidade.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <section class="section">
+    <div class="card reveal">
+      <h2 class="lead-title">Indique. Conecte. Cresça.</h2>
+      <p class="lead-text">Apresente a TopBio a instituições, clínicas, profissionais ou empresas. Quando a parceria é efetivada, pode receber comissões recorrentes de acordo com as condições do programa.</p>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section">
+    <h2 class="section-title">Como funciona</h2>
+    <div class="steps">
+      <article class="step reveal">
+        <div class="step-num">1</div>
+        <h3>Você indica</h3>
+        <p>Apresente a TopBio a uma instituição ou profissional.</p>
+      </article>
+      <article class="step reveal">
+        <div class="step-num">2</div>
+        <h3>Criamos a parceria</h3>
+        <p>A nossa equipa conduz o contacto e a proposta.</p>
+      </article>
+      <article class="step reveal">
+        <div class="step-num">3</div>
+        <h3>Você recebe</h3>
+        <p>Comissões conforme as parcerias concretizadas.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- POTENCIAL -->
+  <section class="section">
+    <div class="earn reveal">
+      <div class="earn-main">
+        <p class="earn-label">Potencial de ganhos com indicações</p>
+        <div class="earn-figure">
+          <span class="earn-prefix">+ DE</span>
+          <span class="earn-value"><span data-count="3000">3.000</span>€<sup>*</sup></span>
+        </div>
+        <p class="earn-note">É possível construir uma renda recorrente.</p>
+      </div>
+      <div class="seal">
+        <small>Trabalho</small>
+        <strong>EXTRA</strong>
+        <small>Grandes possibilidades</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANTAGENS -->
+  <section class="section">
+    <h2 class="section-title">Vantagens da parceria</h2>
+    <div class="benefits">
+      <article class="benefit reveal">
+        <span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3>Produtos de qualidade</h3>
+          <p>Portfólio legalizado e pensado para o mercado europeu.</p>
+        </div>
+      </article>
+      <article class="benefit reveal">
+        <span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3>Suporte especializado</h3>
+          <p>Materiais informativos e acompanhamento da equipa.</p>
+        </div>
+      </article>
+      <article class="benefit reveal">
+        <span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3>Condições exclusivas</h3>
+          <p>Proposta comercial própria para parceiros elegíveis.</p>
+        </div>
+      </article>
+      <article class="benefit reveal">
+        <span class="check"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <div>
+          <h3>Agilidade e continuidade</h3>
+          <p>Entrega organizada e relação de longo prazo.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="cta reveal">
+      <h2>Vamos conversar?</h2>
+      <p>Descubra como a TopBio pode agregar valor à sua instituição e à vida das pessoas.</p>
+      <a class="btn btn-wa" href="https://wa.me/351918705905?text=Ol%C3%A1%2C%20vi%20o%20flyer%20de%20parcerias%20da%20TopBio%20e%20gostava%20de%20saber%20mais." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.15-.17.2-.35.22-.64.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.13-.27-.2-.57-.35M12 2a10 10 0 00-8.6 15.09L2 22l5.05-1.32A10 10 0 1012 2m0 1.67a8.32 8.32 0 016.98 12.85l-.2.32.85 3.1-3.18-.83-.31.18A8.33 8.33 0 1112 3.67"/></svg>
+        Falar no WhatsApp
+      </a>
+      <a class="btn btn-alt" href="https://www.topbioeuropa.com" target="_blank" rel="noopener">Visitar o site</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="contacts">
+      <a class="contact" href="tel:+351918705905">
+        <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg></span>
+        +351 918 705 905
+      </a>
+      <a class="contact" href="mailto:contato@topbioeuropa.com">
+        <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2m0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>
+        contato@topbioeuropa.com
+      </a>
+      <a class="contact" href="https://www.topbioeuropa.com" target="_blank" rel="noopener">
+        <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20m6.9 6h-2.95a15.7 15.7 0 00-1.38-3.56A8.03 8.03 0 0118.9 8M12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96M4.26 14a7.8 7.8 0 010-4h3.38a16.6 16.6 0 000 4H4.26m.84 2h2.95c.32 1.25.78 2.45 1.38 3.56A8 8 0 015.1 16m2.95-8H5.1a8 8 0 014.33-3.56A15.7 15.7 0 008.05 8M12 19.96A13.8 13.8 0 0110.09 16h3.82A13.8 13.8 0 0112 19.96M14.34 14H9.66a14.8 14.8 0 010-4h4.68a14.7 14.7 0 010 4m.23 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8 8 0 01-4.33 3.56M16.36 14a16.6 16.6 0 000-4h3.38a7.8 7.8 0 010 4h-3.38z"/></svg></span>
+        www.topbioeuropa.com
+      </a>
+      <a class="contact" href="https://instagram.com/distribuidortopbioeuropa" target="_blank" rel="noopener">
+        <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 01-1.38-.9 3.8 3.8 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.9 5.9 0 00-2.13 1.38A5.9 5.9 0 00.63 4.14c-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91a5.9 5.9 0 001.38 2.13 5.9 5.9 0 002.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 002.13-1.38 5.9 5.9 0 001.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 00-1.38-2.13A5.9 5.9 0 0019.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0m0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32m0 10.16a4 4 0 110-8 4 4 0 010 8m7.85-10.4a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0"/></svg></span>
+        @distribuidortopbioeuropa
+      </a>
+    </div>
+
+    <p class="disclaimer">*O valor apresentado é um exemplo de potencial e não constitui garantia de rendimento. Os ganhos dependem das parcerias efetivadas e das condições comerciais aplicáveis.</p>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+      var num = e.target.querySelector('[data-count]');
+      if (num) countUp(num);
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.reveal').forEach(function(el, i){
+    el.style.transitionDelay = (Math.min(i, 3) * 70) + 'ms';
+    io.observe(el);
+  });
+
+  function countUp(el){
+    var target = parseInt(el.dataset.count, 10);
+    var start = performance.now(), dur = 1100;
+    function frame(now){
+      var p = Math.min((now - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('pt-PT');
+      if (p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+})();
+</script>
+</body>
+</html>
